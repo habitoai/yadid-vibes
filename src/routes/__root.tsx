@@ -72,23 +72,35 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Yadid Vibes is an AI-powered e-commerce website designer specializing in creating visually engaging online stores." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Yadid Vibes is an AI-powered e-commerce website designer specializing in creating visually engaging online stores." },
+      { title: "Yadid Vibes" },
+      {
+        name: "description",
+        content:
+          "Yadid Vibes is an AI-powered e-commerce website designer specializing in creating visually engaging online stores.",
+      },
+      { name: "author", content: "Yadid Vibes" },
+      { property: "og:title", content: "Yadid Vibes" },
+      {
+        property: "og:description",
+        content:
+          "Yadid Vibes is an AI-powered e-commerce website designer specializing in creating visually engaging online stores.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Lovable App" },
-      { name: "twitter:description", content: "Yadid Vibes is an AI-powered e-commerce website designer specializing in creating visually engaging online stores." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e3846ec6-ca7a-40fb-a152-279e5d39c7a3/id-preview-7a1cb7b6--5ca87b16-54b7-4254-acff-1b3a4fea413e.lovable.app-1779394318062.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e3846ec6-ca7a-40fb-a152-279e5d39c7a3/id-preview-7a1cb7b6--5ca87b16-54b7-4254-acff-1b3a4fea413e.lovable.app-1779394318062.png" },
+      { name: "twitter:title", content: "Yadid Vibes" },
+      {
+        name: "twitter:description",
+        content:
+          "Yadid Vibes is an AI-powered e-commerce website designer specializing in creating visually engaging online stores.",
+      },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap",
+      },
       { rel: "stylesheet", href: appCss },
     ],
   }),
